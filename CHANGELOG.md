@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.0 (2026-12-31)
+
+### Features
+
+- **payment-requests:** add optional `ItemCode` to `PaymentLinkItem` when creating a payment link
+
 ## 2.1.1 (2026-10-30)
 
 ### Bug Fixes
