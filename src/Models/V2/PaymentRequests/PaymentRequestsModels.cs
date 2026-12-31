@@ -105,6 +105,12 @@ public class PaymentLinkItem
 
     [JsonPropertyName("taxPercentage")]
     public TaxPercentage? TaxPercentage { get; set; }
+
+    /// <summary>
+    /// Product code, at most 50 characters. Used for e-invoice integration.
+    /// </summary>
+    [JsonPropertyName("itemCode")]
+    public string? ItemCode { get; set; }
 }
 
 /// <summary>

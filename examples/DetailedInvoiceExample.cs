@@ -51,7 +51,8 @@ public class DetailedInvoiceExample
                         Quantity = 2,
                         Price = 25000,
                         Unit = "piece",
-                        TaxPercentage = (TaxPercentage)10
+                        TaxPercentage = (TaxPercentage)10,
+                        ItemCode = "SP-001"
                     },
                     new()
                     {
@@ -59,7 +60,8 @@ public class DetailedInvoiceExample
                         Quantity = 1,
                         Price = 15000,
                         Unit = "piece",
-                        TaxPercentage = (TaxPercentage)10
+                        TaxPercentage = (TaxPercentage)10,
+                        ItemCode = "SP-002"
                     },
                     new()
                     {
@@ -67,7 +69,8 @@ public class DetailedInvoiceExample
                         Quantity = 1,
                         Price = 50000,
                         Unit = "piece",
-                        TaxPercentage = (TaxPercentage)10
+                        TaxPercentage = (TaxPercentage)10,
+                        ItemCode = "SP-003"
                     }
                 ],
 
